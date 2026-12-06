@@ -1,0 +1,17 @@
+version: v1
+spec: addfiles
+asset:
+  type: release
+  version: "1.0.0"
+  os: web
+  arch: wasm32
+  channel: stable
+  web_engine: phaser
+  web_version: "4.2.1"
+  web_variant: browser
+  files:
+    - file: index.html
+    - file: game.js
+    - file: blazium-phaser.js
+    - file: phaser.min.js
+    - file: logo.png
